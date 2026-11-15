@@ -1,7 +1,8 @@
 # Offline fixture provenance
 
 The `system-prompt-*.fragment.txt` files are literal excerpts from the official
-`@deepseek-ai/dsh-system-prompt` npm packages. They contain only the tail of
+`@deepseek-ai/dsh-system-prompt` packages. The rc.3 input was captured from the
+local official desktop; older inputs came from npm. They contain only the tail of
 `SystemPrompt.assemble`, beginning with the waterfall call and ending with its
 return statement. The tests wrap these fragments in an async function and invoke
 the real exported patcher; they do not reproduce the replacement algorithm.
@@ -67,3 +68,22 @@ node --test tests/complete-prompt-compat.test.mjs
 No network, dependency install, actual Harness installation, host discovery,
 application patching, or restart is used by these tests. Only fixture reads and
 pure exported text functions are used.
+
+## 0.2.2-rc.3 desktop host fragments
+
+`host-0.2.2-rc.3.json` contains eleven literal excerpts from the locally installed
+official Windows desktop build `6b729fedde0c8fd03af7afdf5a711aa64fe87c3b`, read
+on 2026-11-15. Its provenance table records original archive-relative file paths,
+line ranges and complete module SHA-256 hashes. No npm archive was downloaded
+or claimed verified for these inputs. DeepSeek's MIT notice is retained in
+`dsh-system-prompt-LICENSE` and applies to these official source excerpts.
+
+The standalone rc.3 SystemPrompt fragment is the assembly return block at
+lines 401-412; its full-module SHA-256 is
+`619c2f5d6291377e85eb2a682476ab5fa96a2c5e03230fbf0ed6c4d06fa704ac`.
+The other excerpts preserve the runtime pipeline bundle and its types method,
+Agent pre-step and message guard, typed escalation, reminder listeners,
+approval sentence, split PTC controls, deliverable guidance and desktop import.
+They are fixed unpatched inputs, not derived from current replacement strings.
+Tests perform text transformations and execute these isolated fragments with
+synthetic services; they never execute a model call or patch installed files.

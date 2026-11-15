@@ -1,5 +1,5 @@
-> Independent compatibility build `1.1.71-compat.0.2.2rc1.2`, including the CLI backup crash fix and previous cwd/Windows restart fixes: see
-> [Harness 0.2.2-rc.1 compatibility, validation scope, and installation](docs/compat-0.2.2-rc.1.md).
+> Independent compatibility build `1.1.71-compat.0.2.2rc3.1`, updated for the rc.3 tool pipeline and Agent loop, retaining the CLI backup/cwd/Windows restart fixes: see
+> [Harness 0.2.2-rc.3 compatibility, validation scope, and installation](docs/compat-0.2.2-rc.3.md).
 > Original project and author: [YuJunZhiXue/dsh-purge](https://github.com/YuJunZhiXue/dsh-purge).
 
 <p align="center">

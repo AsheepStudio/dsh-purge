@@ -1,5 +1,5 @@
-> 本分支为独立兼容修正版 `1.1.71-compat.0.2.2rc1.2`，修复 CLI 备份导致的 Host 崩溃，并保留此前工具组装、cwd 与 Windows 重启修复。
-> [修改范围、验证限制与安装说明](docs/compat-0.2.2-rc.1.md)。
+> 本分支为独立兼容修正版 `1.1.71-compat.0.2.2rc3.1`，适配 rc.3 工具管线、拆分模块与 Agent 循环，并保留此前 CLI 备份、cwd 与 Windows 重启修复。
+> [修改范围、验证限制与安装说明](docs/compat-0.2.2-rc.3.md)。
 > 原项目及作者：[YuJunZhiXue/dsh-purge](https://github.com/YuJunZhiXue/dsh-purge)。
 
 <p align="center">

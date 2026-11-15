@@ -10,7 +10,7 @@ const patch = ALL_PATCHES.find((entry) => entry.id === 40);
 assert.ok(patch, "the real patch #40 must be exported");
 const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
 const fixture = (name) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), "utf8").replace(/\r\n/g, "\n");
-const official = new Map(["0.2.0-rc.2", "0.2.1-rc.2", "0.2.2-rc.1"].map((version) => [
+const official = new Map(["0.2.0-rc.2", "0.2.1-rc.2", "0.2.2-rc.1", "0.2.2-rc.3"].map((version) => [
   version,
   fixture(`system-prompt-${version}.fragment.txt`),
 ]));
@@ -124,9 +124,9 @@ for (const [version, source] of official) {
       test(`${version}: complete=${complete}, runtimeContextSuppressed=${suppressed}`, async () => {
         const output = applyReplacementsToText(source, patch);
         assert.equal(output.changed, true);
-        const outcome = await exercise(output.text, { complete, suppressed, providerOwnedTools: version === "0.2.2-rc.1" });
+        const outcome = await exercise(output.text, { complete, suppressed, providerOwnedTools: version.startsWith("0.2.2-") });
         checkSections(outcome, complete);
-        if (version === "0.2.2-rc.1") assert.notEqual(outcome.result.tools, outcome.transformed.tools);
+        if (version.startsWith("0.2.2-")) assert.notEqual(outcome.result.tools, outcome.transformed.tools);
         if (!suppressed) {
           assert.equal(outcome.result.contexts, outcome.contexts, "unsuppressed contexts must keep their array identity");
         } else if (version !== "0.2.0-rc.2") {
