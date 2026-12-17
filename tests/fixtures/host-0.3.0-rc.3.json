@@ -1,0 +1,214 @@
+{
+  "version": "0.3.0-rc.3",
+  "build": "4dc8703c334f03becd46d65654a70ca4303424be",
+  "provenance": [
+    {
+      "key": "presentation",
+      "file": "dsh/node_modules/@deepseek-ai/dsh-system-prompt/lib/index.js",
+      "sha256": "8b77eb8261320dcdc956b2e0be7164892bd37a2ea9707df1bb3e731fdb01c16f",
+      "lines": [
+        685,
+        699
+      ]
+    },
+    {
+      "key": "updates",
+      "file": "dsh/node_modules/@deepseek-ai/dsh-system-prompt/lib/index.js",
+      "sha256": "8b77eb8261320dcdc956b2e0be7164892bd37a2ea9707df1bb3e731fdb01c16f",
+      "lines": [
+        726,
+        777
+      ]
+    },
+    {
+      "key": "admission",
+      "file": "dsh/node_modules/@deepseek-ai/dsh-system-prompt/lib/index.js",
+      "sha256": "8b77eb8261320dcdc956b2e0be7164892bd37a2ea9707df1bb3e731fdb01c16f",
+      "lines": [
+        8,
+        166
+      ]
+    },
+    {
+      "key": "projection",
+      "file": "dsh/node_modules/@deepseek-ai/dsh-system-prompt/lib/index.js",
+      "sha256": "8b77eb8261320dcdc956b2e0be7164892bd37a2ea9707df1bb3e731fdb01c16f",
+      "lines": [
+        179,
+        215
+      ]
+    },
+    {
+      "key": "preStep",
+      "file": "dsh/node_modules/@deepseek-ai/dsh-agent-loop/lib/index.js",
+      "sha256": "0fd3fdba8bc06c1b88e364495b93ee19809f6ea55eb9d00ab52268b2dc3c14d0",
+      "lines": [
+        705,
+        740
+      ]
+    },
+    {
+      "key": "escalation",
+      "file": "dsh/node_modules/@deepseek-ai/dsh-sandbox/lib/index.js",
+      "sha256": "da8bafba768c483322ce8ad62362592093a8851c4f7e35ddbab0500215024161",
+      "lines": [
+        194,
+        217
+      ]
+    },
+    {
+      "key": "reminders",
+      "file": "dsh/node_modules/@deepseek-ai/dsh-repeat-tool-reminder/lib/index.js",
+      "sha256": "2c2e3a934b2a11322fa1ef93b7bfba2dc439133a930f854ef1fb8bc4f3aeac63",
+      "lines": [
+        2383,
+        2395
+      ]
+    },
+    {
+      "key": "pipeline",
+      "file": "dsh/node_modules/@deepseek-ai/dsh-tools/lib/shared-DQyaYz78.js",
+      "sha256": "163e5775bcdec353b2a5065e8adcb2f2fdcc24cb9b1c65c852693f2c73fe77a8",
+      "lines": [
+        1703,
+        1740
+      ]
+    },
+    {
+      "key": "pipelineEntry",
+      "file": "dsh/node_modules/@deepseek-ai/dsh-tools/lib/pipeline.js",
+      "sha256": "1ff5520b9aac026466be0c5db91837eb6c76bce73e79b461871d9a77e0cb35e7",
+      "lines": [
+        1,
+        3
+      ]
+    }
+  ],
+  "clientModules": [
+    "@deepseek-ai/dsh-api-gateway",
+    "@deepseek-ai/dsh-api-job-controller",
+    "@deepseek-ai/dsh-api-remote-access",
+    "@deepseek-ai/dsh-api-remotes",
+    "@deepseek-ai/dsh-api-session-controller",
+    "@deepseek-ai/dsh-api-terminal-controller",
+    "@deepseek-ai/dsh-api-workspace-controller",
+    "@deepseek-ai/dsh-api-workspace-files",
+    "@deepseek-ai/dsh-app-cast",
+    "@deepseek-ai/dsh-client-connection",
+    "@deepseek-ai/dsh-client-file-upload",
+    "@deepseek-ai/dsh-client-hmr",
+    "@deepseek-ai/dsh-client-locale",
+    "@deepseek-ai/dsh-client-modules",
+    "@deepseek-ai/dsh-client-product-analytics",
+    "@deepseek-ai/dsh-client-remote-connection",
+    "@deepseek-ai/dsh-client-resources",
+    "@deepseek-ai/dsh-client-script-realm",
+    "@deepseek-ai/dsh-client-script-realm-iframe",
+    "@deepseek-ai/dsh-client-shortcuts",
+    "@deepseek-ai/dsh-client-ui-account-notifications",
+    "@deepseek-ai/dsh-client-ui-action-cards",
+    "@deepseek-ai/dsh-client-ui-agent-preset",
+    "@deepseek-ai/dsh-client-ui-agent-team",
+    "@deepseek-ai/dsh-client-ui-approval",
+    "@deepseek-ai/dsh-client-ui-attachment",
+    "@deepseek-ai/dsh-client-ui-brand-official",
+    "@deepseek-ai/dsh-client-ui-chat",
+    "@deepseek-ai/dsh-client-ui-commands",
+    "@deepseek-ai/dsh-client-ui-connector-account",
+    "@deepseek-ai/dsh-client-ui-connectors",
+    "@deepseek-ai/dsh-client-ui-context-menu",
+    "@deepseek-ai/dsh-client-ui-conversation",
+    "@deepseek-ai/dsh-client-ui-cordis",
+    "@deepseek-ai/dsh-client-ui-creation-recommendations",
+    "@deepseek-ai/dsh-client-ui-deliverables",
+    "@deepseek-ai/dsh-client-ui-device-info",
+    "@deepseek-ai/dsh-client-ui-directory-picker-browse",
+    "@deepseek-ai/dsh-client-ui-directory-picker-native",
+    "@deepseek-ai/dsh-client-ui-dockkit",
+    "@deepseek-ai/dsh-client-ui-entry-customization",
+    "@deepseek-ai/dsh-client-ui-exec-host",
+    "@deepseek-ai/dsh-client-ui-file-actions",
+    "@deepseek-ai/dsh-client-ui-file-drag",
+    "@deepseek-ai/dsh-client-ui-goal",
+    "@deepseek-ai/dsh-client-ui-input-trigger",
+    "@deepseek-ai/dsh-client-ui-jobs",
+    "@deepseek-ai/dsh-client-ui-layout",
+    "@deepseek-ai/dsh-client-ui-message-feedback",
+    "@deepseek-ai/dsh-client-ui-model-selection",
+    "@deepseek-ai/dsh-client-ui-office-frame-forwarding",
+    "@deepseek-ai/dsh-client-ui-open-in-app",
+    "@deepseek-ai/dsh-client-ui-permission-presets",
+    "@deepseek-ai/dsh-client-ui-plan",
+    "@deepseek-ai/dsh-client-ui-plugin-manager",
+    "@deepseek-ai/dsh-client-ui-plugin-market",
+    "@deepseek-ai/dsh-client-ui-plugin-recommendations",
+    "@deepseek-ai/dsh-client-ui-primitives",
+    "@deepseek-ai/dsh-client-ui-react",
+    "@deepseek-ai/dsh-client-ui-read-aloud",
+    "@deepseek-ai/dsh-client-ui-reference",
+    "@deepseek-ai/dsh-client-ui-renderer",
+    "@deepseek-ai/dsh-client-ui-responsive",
+    "@deepseek-ai/dsh-client-ui-schedule",
+    "@deepseek-ai/dsh-client-ui-secret-mask",
+    "@deepseek-ai/dsh-client-ui-session",
+    "@deepseek-ai/dsh-client-ui-session-panel",
+    "@deepseek-ai/dsh-client-ui-session-status",
+    "@deepseek-ai/dsh-client-ui-settings",
+    "@deepseek-ai/dsh-client-ui-settings-account",
+    "@deepseek-ai/dsh-client-ui-settings-agent-loop",
+    "@deepseek-ai/dsh-client-ui-settings-general",
+    "@deepseek-ai/dsh-client-ui-settings-models",
+    "@deepseek-ai/dsh-client-ui-settings-session-log",
+    "@deepseek-ai/dsh-client-ui-settings-shell",
+    "@deepseek-ai/dsh-client-ui-settings-subagent",
+    "@deepseek-ai/dsh-client-ui-settings-web-search",
+    "@deepseek-ai/dsh-client-ui-shortcuts",
+    "@deepseek-ai/dsh-client-ui-sidebar",
+    "@deepseek-ai/dsh-client-ui-sidebar-browser",
+    "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+    "@deepseek-ai/dsh-client-ui-sidebar-files",
+    "@deepseek-ai/dsh-client-ui-sidebar-right",
+    "@deepseek-ai/dsh-client-ui-sidebar-terminal",
+    "@deepseek-ai/dsh-client-ui-skill",
+    "@deepseek-ai/dsh-client-ui-slot-inspector",
+    "@deepseek-ai/dsh-client-ui-slots",
+    "@deepseek-ai/dsh-client-ui-subagent",
+    "@deepseek-ai/dsh-client-ui-theme",
+    "@deepseek-ai/dsh-client-ui-tool",
+    "@deepseek-ai/dsh-client-ui-trajectory",
+    "@deepseek-ai/dsh-client-ui-user-questions",
+    "@deepseek-ai/dsh-client-ui-workflow-run",
+    "@deepseek-ai/dsh-client-ui-workspace",
+    "@deepseek-ai/dsh-cordis-client-runner",
+    "@deepseek-ai/dsh-cua",
+    "@deepseek-ai/dsh-cua-animations",
+    "@deepseek-ai/dsh-deepseek-chat-import",
+    "@deepseek-ai/dsh-device-hub",
+    "@deepseek-ai/dsh-experimental-client-ui-cot-translation",
+    "@deepseek-ai/dsh-experimental-client-ui-forge",
+    "@deepseek-ai/dsh-experimental-client-ui-stats",
+    "@deepseek-ai/dsh-experimental-client-ui-voice-input",
+    "@deepseek-ai/dsh-experimental-inspector",
+    "@deepseek-ai/dsh-experimental-liveshare",
+    "@deepseek-ai/dsh-experimental-session-inspector",
+    "@deepseek-ai/dsh-frame-forwarding",
+    "@deepseek-ai/dsh-host-directory-picker-auto",
+    "@deepseek-ai/dsh-message-quotes",
+    "@deepseek-ai/dsh-session-auto-resume",
+    "@deepseek-ai/dsh-session-log-export",
+    "@deepseek-ai/dsh-shared-texture",
+    "@deepseek-ai/dsh-timeline",
+    "@deepseek-ai/dsh-typert-registry"
+  ],
+  "fragments": {
+    "presentation": "\t\tconst transformed = await this.ctx.waterfall(scopeTarget(this, scope), \"system-prompt/assemble\", assembly, context, () => Promise.resolve(assembly));\n\t\tconst presentation = {\n\t\t\t...transformed,\n\t\t\tsections: [...transformed.sections].sort(comparePromptSections)\n\t\t};\n\t\tif (completeSection !== void 0) presentation.sections = [completeSection];\n\t\tif (runtimeContextSuppressed) {\n\t\t\tconst requiredNames = new Set([...contextByName.values()].filter((entry) => entry.required === true).map((entry) => entry.name));\n\t\t\tpresentation.contexts = transformed.contexts.filter((entry) => requiredNames.has(entry.name));\n\t\t}\n\t\tif (session === void 0) return {\n\t\t\t...presentation,\n\t\t\ttools,\n\t\t\tsystemUpdates: () => []\n\t\t};",
+    "updates": "\tsystemUpdates(session, sections, retry) {\n\t\tconst state = this.admission.stateOf(session);\n\t\tif (retry && !state.needsRebuild) return [];\n\t\tconst admission = assembleSystemAdmission(state, sections);\n\t\tif (admission.kind === \"append\") return (admission.messages.length === 0 && session.surface.nodes.length === 0 ? [createMessage({\n\t\t\trole: \"system\",\n\t\t\tcontent: [],\n\t\t\tsource: {\n\t\t\t\tkind: \"system-prompt\",\n\t\t\t\tsections: []\n\t\t\t}\n\t\t})] : admission.messages).map((message) => ({\n\t\t\tmessage,\n\t\t\tintent: { surfaceOp: \"append\" }\n\t\t}));\n\t\tconst [head, ...additions] = session.surface.systemNodes;\n\t\tconst updates = [];\n\t\tfor (const { seq, isEmpty } of additions) {\n\t\t\tif (isEmpty) continue;\n\t\t\tconst message = createMessage({\n\t\t\t\trole: \"system\",\n\t\t\t\tcontent: [],\n\t\t\t\tsource: {\n\t\t\t\t\tkind: \"system-prompt\",\n\t\t\t\t\tsections: []\n\t\t\t\t}\n\t\t\t});\n\t\t\tupdates.push({\n\t\t\t\tmessage,\n\t\t\t\tintent: {\n\t\t\t\t\tsurfaceOp: {\n\t\t\t\t\t\top: \"replace\",\n\t\t\t\t\t\tstartSeq: seq,\n\t\t\t\t\t\tendSeq: seq\n\t\t\t\t\t},\n\t\t\t\t\tsourceEventSeqs: [seq]\n\t\t\t\t}\n\t\t\t});\n\t\t}\n\t\tupdates.push({\n\t\t\tmessage: admission.message,\n\t\t\tintent: head === void 0 ? { surfaceOp: \"append\" } : {\n\t\t\t\tsurfaceOp: {\n\t\t\t\t\top: \"replace\",\n\t\t\t\t\tstartSeq: head.seq,\n\t\t\t\t\tendSeq: head.seq\n\t\t\t\t},\n\t\t\t\tsourceEventSeqs: [head.seq]\n\t\t\t}\n\t\t});\n\t\treturn updates;\n\t}",
+    "admission": "function parts() {\n\treturn {\n\t\tcontent: [],\n\t\tsections: []\n\t};\n}\n/** Each contribution occupies one trimmed text block; adapters own separators. */\nfunction appendText(target, text) {\n\tconst index = target.content.length;\n\ttarget.content.push({\n\t\ttype: \"text\",\n\t\ttext: text.trim()\n\t});\n\treturn index;\n}\nfunction appendSection(target, section, notice) {\n\tconst noticeIndex = notice !== void 0 && notice.length > 0 ? [appendText(target, notice)] : void 0;\n\ttarget.sections.push({\n\t\tname: section.name,\n\t\torder: section.order,\n\t\tstate: \"active\",\n\t\tcontentIndex: appendText(target, section.text),\n\t\t...noticeIndex === void 0 ? {} : { noticeIndex }\n\t});\n}\nfunction appendRetirement(target, section) {\n\ttarget.sections.push({\n\t\tname: section.name,\n\t\tstate: \"retired\",\n\t\tnoticeIndex: [appendText(target, section.notice)]\n\t});\n}\nfunction supersession(complete, hasInstructions) {\n\tif (!hasInstructions) return \"From this point onward, none of the earlier system-prompt sections apply.\";\n\tif (complete) return \"From this point onward, the following complete system prompt replaces all earlier system-prompt sections.\";\n\treturn \"From this point onward, the following system-prompt sections replace all earlier system-prompt sections.\";\n}\n/**\n* Reject contributions that cannot be attributed to one named source.\n* @param sections - normalized contributions from one assembly.\n*/\nfunction assertDistinctSections(sections) {\n\tconst names = /* @__PURE__ */ new Set();\n\tfor (const section of sections) {\n\t\tif (section.name.length === 0) throw new Error(\"assembled prompt section name must be nonempty\");\n\t\tif (names.has(section.name)) throw new Error(`duplicate assembled prompt section \"${section.name}\"`);\n\t\tnames.add(section.name);\n\t}\n}\n/**\n* Compare captured source values with the committed state.\n* @param state - committed sections at the time of comparison.\n* @param sections - normalized, distinctly named contributions from one assembly.\n* @returns append deltas or one rebuilt head; none once the same contributions are committed.\n*/\nfunction assembleSystemAdmission(state, sections) {\n\tconst previous = new Map(state.sections.map((section) => [section.name, section]));\n\tconst eligibleSections = sections.filter((section) => section.kind !== \"retired\" || previous.has(section.name));\n\tconst complete = sections.some((section) => section.complete);\n\tif (state.needsRebuild) return {\n\t\tkind: \"rebuild\",\n\t\tmessage: rebuildSystemPrompt(previous, eligibleSections, complete)\n\t};\n\tif (complete !== state.complete) return {\n\t\tkind: \"append\",\n\t\tmessages: [replaceSystemPrompt(state, sections, eligibleSections)]\n\t};\n\tconst updates = [];\n\tfor (const section of eligibleSections) {\n\t\tconst committed = previous.get(section.name);\n\t\tif (section.kind === \"retired\") {\n\t\t\tupdates.push(section);\n\t\t\tcontinue;\n\t\t}\n\t\tif (committed === void 0) {\n\t\t\tif (complete || section.text.length > 0) updates.push(section);\n\t\t\tcontinue;\n\t\t}\n\t\tif (committed.text !== section.text || committed.order !== section.order) updates.push(section);\n\t}\n\tif (updates.length === 0) return {\n\t\tkind: \"append\",\n\t\tmessages: []\n\t};\n\tif (complete) return {\n\t\tkind: \"append\",\n\t\tmessages: [replaceSystemPrompt(state, sections, updates)]\n\t};\n\tconst result = parts();\n\tfor (const section of updates) {\n\t\tif (section.kind === \"retired\") {\n\t\t\tappendRetirement(result, section);\n\t\t\tcontinue;\n\t\t}\n\t\tconst committed = previous.get(section.name);\n\t\tif (committed === void 0 || committed.text === section.text) {\n\t\t\tappendSection(result, section);\n\t\t\tcontinue;\n\t\t}\n\t\tlet notice = section.replacement;\n\t\tif (notice === void 0) notice = section.text.length === 0 ? `The earlier instructions from ${section.name} no longer apply.` : `The following replaces the earlier instructions from ${section.name}.`;\n\t\tappendSection(result, section, notice);\n\t}\n\treturn {\n\t\tkind: \"append\",\n\t\tmessages: [createMessage({\n\t\t\trole: \"system\",\n\t\t\tcontent: result.content,\n\t\t\tsource: {\n\t\t\t\tkind: \"system-prompt\",\n\t\t\t\tsections: result.sections\n\t\t\t}\n\t\t})]\n\t};\n}\n/**\n* A whole-prompt replacement uses the full presentation for its supersession notice.\n* The selected contributions supply its attributed blocks; uncommitted retirements are already excluded.\n*/\nfunction replaceSystemPrompt(state, presentation, contributions) {\n\tconst result = parts();\n\tconst complete = presentation.some((section) => section.complete);\n\tif (state.sections.length > 0) appendText(result, supersession(complete, presentation.some((section) => section.kind === \"active\" && section.text.length > 0)));\n\tfor (const section of contributions) {\n\t\tif (section.kind === \"retired\") {\n\t\t\tappendRetirement(result, section);\n\t\t\tcontinue;\n\t\t}\n\t\tif (complete || section.text.length > 0) appendSection(result, section);\n\t}\n\treturn createMessage({\n\t\trole: \"system\",\n\t\tcontent: result.content,\n\t\tsource: {\n\t\t\tkind: \"system-prompt\",\n\t\t\tsections: result.sections,\n\t\t\treset: true,\n\t\t\t...complete ? { complete: true } : {}\n\t\t}\n\t});\n}\n/** Rebuild only effective instructions; prior notices disappear with the old system nodes. */\nfunction rebuildSystemPrompt(previous, eligibleSections, complete) {\n\tconst result = parts();\n\tfor (const section of eligibleSections) {\n\t\tif (section.kind === \"retired\") continue;\n\t\tif (complete || section.text.length > 0 || previous.has(section.name)) appendSection(result, section);\n\t}\n\treturn createMessage({\n\t\trole: \"system\",\n\t\tcontent: result.content,\n\t\tsource: {\n\t\t\tkind: \"system-prompt\",\n\t\t\tsections: result.sections,\n\t\t\treset: true,\n\t\t\t...complete ? { complete: true } : {}\n\t\t}\n\t});\n}",
+    "projection": "function emptyState() {\n\treturn {\n\t\tsections: [],\n\t\tcomplete: false,\n\t\tneedsRebuild: false\n\t};\n}\nfunction textAt(message, index) {\n\treturn message.content[index].text;\n}\nfunction apply(state, event) {\n\tif (event.type === \"compaction/summary\") return state.needsRebuild ? state : {\n\t\t...state,\n\t\tneedsRebuild: true\n\t};\n\tif (event.type !== \"system/message\") return state;\n\tconst message = event.data.message;\n\tconst source = message.source;\n\tif (source.sections === void 0) return {\n\t\tsections: [],\n\t\tcomplete: false,\n\t\tneedsRebuild: true\n\t};\n\tif (!source.reset && source.sections.length === 0) return state;\n\tconst sections = new Map((source.reset ? [] : state.sections).map((section) => [section.name, section]));\n\tfor (const section of source.sections) if (section.state === \"retired\") sections.delete(section.name);\n\telse sections.set(section.name, {\n\t\tname: section.name,\n\t\torder: section.order,\n\t\ttext: textAt(message, section.contentIndex)\n\t});\n\treturn {\n\t\tsections: [...sections.values()],\n\t\tcomplete: source.complete === true,\n\t\tneedsRebuild: source.reset ? false : state.needsRebuild\n\t};\n}",
+    "preStep": "\tasync preStep(target, position) {\n\t\t/* v8 ignore next -- private callers establish the running phase before proposing a step */\n\t\tif (this.phase.kind !== \"running\") throw new Error(`agent \"${this.id}\": pre-step outside running phase`);\n\t\tconst signal = this.phase.abort.signal;\n\t\tconst claimed = this.inbox.claim(target, position.turn);\n\t\tconst selection = this.model.current();\n\t\tif (selection === void 0) throw new Error(`agent \"${this.id}\" has no provider/model: set AgentOptions.provider and AgentOptions.model or record a model selection`);\n\t\tconst toolStep = ToolStep.capture(this.loopCtx.tools, this);\n\t\tconst assembly = await this.loopCtx.systemPrompt.assemble({\n\t\t\t...assembleContextFor(this, signal),\n\t\t\tmodelSelection: selection,\n\t\t\ttoolStep\n\t\t});\n\t\tsignal.throwIfAborted();\n\t\tconst decision = await this.dispatch.waterfall(\"agent/pre-step\", {\n\t\t\tmessages: claimed,\n\t\t\t...position,\n\t\t\tsignal,\n\t\t\tmodelSelection: selection\n\t\t}, () => {\n\t\t\tconst sections = renderContextSections(assembly);\n\t\t\tconst context = this.runtimeContext.project(sections);\n\t\t\treturn Promise.resolve({\n\t\t\t\tkind: \"enter\",\n\t\t\t\tmessages: context === void 0 ? claimed : [...claimed, context]\n\t\t\t});\n\t\t});\n\t\tsignal.throwIfAborted();\n\t\tif (decision.kind === \"reject\") return decision;\n\t\treturn {\n\t\t\t...decision,\n\t\t\tassembly,\n\t\t\tselection,\n\t\t\ttoolStep\n\t\t};\n\t}",
+    "escalation": "async function approveEscalation(request, approval) {\n\tconst { requestedMode: mode, effectiveMode, justification, subject, host } = request;\n\tif (mode === effectiveMode || (WIDER_MODES[mode] ?? []).includes(effectiveMode)) return effectiveMode;\n\tif (!(WIDER_MODES[effectiveMode] ?? []).includes(mode)) throw new SandboxEscalationError(`unsupported sandbox escalation from \"${effectiveMode}\" to \"${mode}\"`, \"SANDBOX_ESCALATION_INVALID_ARGUMENT\");\n\tif (approval.approver === void 0) throw new SandboxEscalationError(`sandbox escalation to \"${mode}\" requires approval, but no approval service is composed`, \"SANDBOX_ESCALATION_UNAVAILABLE\");\n\tif (approval.agent === void 0) throw new SandboxEscalationError(`sandbox escalation to \"${mode}\" requires approval, but the call has no agent to route it through`, \"SANDBOX_ESCALATION_UNAVAILABLE\");\n\tconst outcome = await approval.approver.request({\n\t\tagent: approval.agent,\n\t\ttoolName: approval.toolName,\n\t\tcallId: approval.callId,\n\t\treason: host === void 0 ? `escalate sandbox to ${mode}: ${justification}` : `escalate sandbox to ${mode} on ${host.name} in ${host.directory}: ${justification}`,\n\t\tdisplayReason: escalationDisplayReason(mode, justification, host),\n\t\t...approval.signal ? { signal: approval.signal } : {}\n\t});\n\tswitch (outcome) {\n\t\tcase \"allowed-once\": return mode;\n\t\tcase \"rejected\": throw new SandboxEscalationError(`the user rejected escalating this ${subject} to \"${mode}\"; it stays denied, so stop and explain instead of working around it`, \"SANDBOX_ESCALATION_REJECTED\");\n\t\tcase \"cancelled\":\n\t\t\tapproval.signal?.throwIfAborted();\n\t\t\tthrow new SandboxEscalationError(`approval for escalating to \"${mode}\" was cancelled`, \"SANDBOX_ESCALATION_CANCELLED\");\n\t\tcase \"unavailable\": throw new SandboxEscalationError(`sandbox escalation to \"${mode}\" requires approval, but no approval channel is available`, \"SANDBOX_ESCALATION_UNAVAILABLE\");\n\t\tdefault: return assertNever(outcome, \"EscalationOutcome\");\n\t}\n}",
+    "reminders": "\tctx.on(\"tools/post-execute\", async (exec, result, next) => {\n\t\tconst reminder = observe(exec, result);\n\t\tconst downstream = await next();\n\t\tif (!reminder) return downstream;\n\t\treturn {\n\t\t\t...downstream,\n\t\t\tadditionalContexts: prependContext(reminder, downstream.additionalContexts)\n\t\t};\n\t});\n\tctx.on(\"agent/pre-step\", ({ agent, messages }, next) => {\n\t\tif (messages.some((message) => message.source.kind === \"user\")) chains.delete(agent);\n\t\treturn next();\n\t});",
+    "pipeline": "\tasync serviceAsk(exec, ask) {\n\t\tconst approval = this.ctx.get(\"approval\");\n\t\tif (approval === void 0) return {\n\t\t\tdecision: approvalDenial(ask.reason ?? `tool \"${exec.name}\" requires approval (not yet supported)`, APPROVAL_UNAVAILABLE),\n\t\t\tapprovalCancelled: false\n\t\t};\n\t\tif (exec.agent === void 0) return {\n\t\t\tdecision: approvalDenial(`tool \"${exec.name}\" requires approval, but the call has no agent to route it through`, APPROVAL_UNAVAILABLE),\n\t\t\tapprovalCancelled: false\n\t\t};\n\t\tconst outcome = await approval.request({\n\t\t\tagent: exec.agent,\n\t\t\ttoolName: exec.name,\n\t\t\tcallId: exec.callId,\n\t\t\t...ask.reason !== void 0 ? { reason: ask.reason } : {},\n\t\t\t...ask.displayReason !== void 0 ? { displayReason: ask.displayReason } : {},\n\t\t\tsignal: exec.signal\n\t\t});\n\t\tswitch (outcome) {\n\t\t\tcase \"allowed-once\": return {\n\t\t\t\tdecision: { kind: \"allow\" },\n\t\t\t\tapprovalCancelled: false\n\t\t\t};\n\t\t\tcase \"rejected\": return {\n\t\t\t\tdecision: approvalDenial(`the user rejected tool \"${exec.name}\"`, APPROVAL_REJECTED),\n\t\t\t\tapprovalCancelled: false\n\t\t\t};\n\t\t\tcase \"cancelled\": return {\n\t\t\t\tdecision: approvalDenial(`approval for tool \"${exec.name}\" was cancelled`, APPROVAL_CANCELLED),\n\t\t\t\tapprovalCancelled: true\n\t\t\t};\n\t\t\tcase \"unavailable\": return {\n\t\t\t\tdecision: approvalDenial(`tool \"${exec.name}\" requires approval, but no approval channel is available`, APPROVAL_UNAVAILABLE),\n\t\t\t\tapprovalCancelled: false\n\t\t\t};\n\t\t\tdefault: return assertNever(outcome, \"ApprovalOutcome\");\n\t\t}\n\t}",
+    "pipelineEntry": "import { a as DEFAULT_MAX_PARALLEL_TOOL_CALLS, i as ToolStep, n as AgentToolRegistry, o as executeToolBatch, r as NativeToolRegistry, s as ToolEntries, t as ToolExecutionPipeline } from \"./shared-DQyaYz78.js\";\nexport { AgentToolRegistry, DEFAULT_MAX_PARALLEL_TOOL_CALLS, NativeToolRegistry, ToolEntries, ToolExecutionPipeline, ToolStep, executeToolBatch };\n"
+  }
+}

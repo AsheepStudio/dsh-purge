@@ -1,5 +1,25 @@
 # Offline fixture provenance
 
+## 0.3.0-rc.3 installed desktop
+
+`host-0.3.0-rc.3.json` freezes nine literal excerpts from the original local
+official Windows build `4dc8703c334f03becd46d65654a70ca4303424be`, read on
+2026-12-17. Its provenance records module paths, line ranges and SHA-256 hashes;
+its client inventory comes from the installed package manifests. No npm archive
+was downloaded for these inputs. DeepSeek's MIT notice is retained below in
+`dsh-system-prompt-LICENSE` and applies to these official source excerpts.
+
+The excerpts include the presentation block, native admission/projection
+functions, session update method, ToolStep pre-step, escalation, reminders and
+the actual exported pipeline's shared bundle. They are independent unpatched
+inputs, not strings copied from the current patch definitions. The complete
+SystemPrompt module SHA-256 is
+`8b77eb8261320dcdc956b2e0be7164892bd37a2ea9707df1bb3e731fdb01c16f`.
+Tests execute the real text patcher and literal host functions with synthetic
+state. They do not modify an installation or contact a model or account service.
+
+## Earlier assembly fragments
+
 The `system-prompt-*.fragment.txt` files are literal excerpts from the official
 `@deepseek-ai/dsh-system-prompt` packages. The rc.3 input was captured from the
 local official desktop; older inputs came from npm. They contain only the tail of
